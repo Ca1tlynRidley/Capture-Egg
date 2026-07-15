@@ -1,5 +1,11 @@
 # Capture Egg
 
+<p align="center">
+  <img src="images/egg.png" alt="Capture Egg" width="350">
+</p>
+
+Capture mobs, carry them safely, and release them anywhere.
+
 A reusable mob-capturing item for **Minecraft 1.20.1 Fabric**.
 
 Capture mobs, carry them safely, and release them whenever you need them. Each Capture Egg can hold one mob at a time and becomes reusable after the mob is released.
@@ -44,6 +50,10 @@ The Capture Egg is crafted using:
 - 1 Nether Star
 - 2 Netherite Ingots
 - 1 Cobweb
+- 
+<p align="center">
+  <img src="images/craft.png" alt="Capture Egg crafting recipe" width="500">
+</p>
 
 ## Requirements
 
